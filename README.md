@@ -319,11 +319,11 @@ Sayıyı yazıya çevirme, il plaka kodları, resmi tatiller ve atasözleri.
 <!-- YAYIN:BASLA -->
 | Yayın | Tarih |
 |---|---|
-| [**Winterball**](https://github.com/Enskygr234/winter-browser-releases/releases/tag/wd-winterball) | 23 Ekim 2026 |
-| [**Demir Fitness**](https://github.com/Enskygr234/winter-browser-releases/releases/tag/wd-winter-gym) | 23 Ekim 2026 |
-| [**Son Vardiya**](https://github.com/Enskygr234/winter-browser-releases/releases/tag/wd-son-vardiya) | 23 Ekim 2026 |
-| [**Son Tren**](https://github.com/Enskygr234/winter-browser-releases/releases/tag/wd-son-tren) | 23 Ekim 2026 |
-| [**Son Kış**](https://github.com/Enskygr234/winter-browser-releases/releases/tag/wd-son-kis) | 23 Ekim 2026 |
+| [**eclyra-asistan · Eclyra Asistan 1.0.6**](https://github.com/Enskygr234/eclyra-asistan/releases/tag/v1.0.6) | 28 Kasım 2026 |
+| [**eduverse-ai · EduVerse AI · build 5**](https://github.com/Enskygr234/eduverse-ai/releases/tag/build-5) | 16 Kasım 2026 |
+| [**eduverse-ai · EduVerse AI · build 3**](https://github.com/Enskygr234/eduverse-ai/releases/tag/build-3) | 16 Kasım 2026 |
+| [**FloatingDock 1.5.0**](https://github.com/Enskygr234/FloatingDock/releases/tag/v1.5.0) | 11 Kasım 2026 |
+| [**Kalem 1.0.0**](https://github.com/Enskygr234/kalem/releases/tag/v1.0.0) | 9 Kasım 2026 |
 
 <sub>Hepsi ve daha fazlası: [enskygr234.github.io](https://enskygr234.github.io/)</sub>
 <!-- YAYIN:BITIS -->
