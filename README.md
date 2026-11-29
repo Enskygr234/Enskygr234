@@ -254,6 +254,7 @@ Sayıyı yazıya çevirme, il plaka kodları, resmi tatiller ve atasözleri.
 | [Kar Birleştir](https://github.com/Enskygr234/kar-birlestir) | 2048 tarzı: kar tanesinden Ayaz Ata'ya |
 | [Kızak](https://github.com/Enskygr234/kizak) | Ağaçlara çarpmadan sonsuz kızak |
 | [XOX](https://github.com/Enskygr234/xox-oyunu) | Minimax'lı yenilmez bilgisayara karşı XOX |
+| [Yörünge](https://github.com/Enskygr234/yorunge) | Tek tuşla gezegenden gezegene atlanan uzay oyunu · [oyna](https://enskygr234.github.io/yorunge/) |
 | [Ayaz Ata'nın Feneri](https://enskygr234.github.io/ensdewloper.github.io/ayaz-feneri/) · [Son Kış](https://enskygr234.github.io/?q=Son%20K%C4%B1%C5%9F) · [Kayıp Fener](https://enskygr234.github.io/?q=Kay%C4%B1p%20Fener) | Platform ve masal oyunları |
 | [Korku Modu](https://github.com/Enskygr234/korku-modu) | Minecraft için Türk efsaneleri korku modu |
 
@@ -267,6 +268,13 @@ Sayıyı yazıya çevirme, il plaka kodları, resmi tatiller ve atasözleri.
 | [İndirim Avcısı](https://github.com/Enskygr234/indirim-avcisi) | Güvenilir mağazalardaki indirimleri 30 dakikada bir toplar |
 | [Winterball](https://github.com/Enskygr234/Winterball) · [GolHaber](https://github.com/Enskygr234/golhaber) | Canlı skor, puan durumu, gol bildirimi |
 | [Demir Fitness](https://github.com/Enskygr234/Winter-gym) · [FITTRACK](https://github.com/Enskygr234/FITTRACK) | Antrenman ve beslenme takibi |
+| [Eclyra Asistan](https://github.com/Enskygr234/eclyra-asistan) | Gemini ile Türkçe konuşan sesli asistan, "Hey Eclyra" ile uyanır |
+| [Kod Editör](https://github.com/Enskygr234/kod-editor) | Monaco motorlu, telefonda HTML/JS/Python çalıştıran kod editörü |
+| [Ekranix](https://github.com/Enskygr234/Ekranix) | Telefon ve Android TV için M3U / Xtream destekli IPTV oynatıcı |
+| [Voltix](https://github.com/Enskygr234/voltix-android) | Pil ve şarj izleme: akım, güç, sıcaklık, pil sağlığı |
+| [NEXORA OS](https://github.com/Enskygr234/NEXORA-OS) | Cyberpunk tasarımlı Android ana ekran (launcher) |
+| [LifeOS](https://github.com/Enskygr234/lifeos-android) | Görev, hedef, alışkanlık ve not yönetimi, çevrimdışı |
+| [EduVerse AI](https://github.com/Enskygr234/eduverse-ai) | Yapay zekâ destekli, oyunlaştırılmış öğrenme platformu |
 
 **Windows araçları**
 
@@ -276,6 +284,13 @@ Sayıyı yazıya çevirme, il plaka kodları, resmi tatiller ve atasözleri.
 | [SA Garage](https://github.com/Enskygr234/sa-garage) | San Andreas launcher ve mod yöneticisi |
 | [PC Cep Asistanı](https://github.com/Enskygr234/pc-cep-asistani) | Kurulumsuz sistem bilgisi ve tanılama |
 | [Winter Browser](https://github.com/Enskygr234/winter-browser-releases) | Fütüristik masaüstü tarayıcı |
+| [FloatingDock](https://github.com/Enskygr234/FloatingDock) | Windows 10/11 için kil tasarımlı dock, üst çubuk ve Başlat menüsü |
+| [Kalem](https://github.com/Enskygr234/kalem) | Her uygulamada çalışan yapay zekâ yazım asistanı (`Ctrl+Alt+Boşluk`) |
+| [Pano](https://github.com/Enskygr234/pano) | Aranabilir pano (clipboard) geçmişi (`Ctrl+Alt+V`) |
+| [Adlandır](https://github.com/Enskygr234/adlandir) | Canlı önizlemeli, geri alınabilir toplu dosya adlandırma |
+| [Disk Harita](https://github.com/Enskygr234/disk-harita) | Diskte yeri neyin kapladığını treemap ile gösterir |
+| [Nova Tools](https://github.com/Enskygr234/nova-tools-windows) | Günlük işleri tek pencerede toplayan çevrimdışı araç kutusu |
+| [Sentinel PC](https://github.com/Enskygr234/sentinel-pc-windows) | İşlemci, bellek, disk ve ağı canlı izleyen sistem monitörü |
 | [Buz Arşiv](https://enskygr234.github.io/?q=Buz%20Ar%C5%9Fiv) · [Ayaz Launcher](https://enskygr234.github.io/?q=Ayaz%20Launcher) · [Masaüstü Kar](https://enskygr234.github.io/?q=Masa%C3%BCst%C3%BC%20Kar) · [Klavye Ayazı](https://enskygr234.github.io/?q=Klavye%20Ayaz%C4%B1) | Küçük kış temalı masaüstü araçları |
 | [Hazır .exe dosyaları](https://github.com/Enskygr234/indirmeler) | Windows uygulamalarımın indirmeleri |
 
@@ -289,6 +304,7 @@ Sayıyı yazıya çevirme, il plaka kodları, resmi tatiller ve atasözleri.
 | [kar.js](https://github.com/Enskygr234/kar-js) | Sitene tek satırla kar yağdır |
 | [Buz Şifre](https://github.com/Enskygr234/buz-sifre) · [Şifre Üretici](https://github.com/Enskygr234/sifre-uretici) | Akılda kalan ama kırılması zor şifreler |
 | [Wintercle](https://github.com/Enskygr234/wintercle) | Kar yağışı altında odak zamanlayıcısı |
+| [Odak](https://github.com/Enskygr234/odak) | Görev listeli, tek dosyalık Pomodoro · [aç](https://enskygr234.github.io/odak/) |
 | [Piksel Ayaz](https://github.com/Enskygr234/piksel-ayaz) | Tarayıcıda piksel sanatı çiz |
 | [Kar Tanesi](https://github.com/Enskygr234/kar-tanesi) | Adını yaz, sana özel SVG kar tanesi çıksın |
 | [Nardugan](https://github.com/Enskygr234/nardugan) | Kış gündönümüne astronomik geri sayım |

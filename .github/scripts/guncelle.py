@@ -48,12 +48,24 @@ def kis_bolumu(bugun):
             f"Her gün kendiliğinden güncellenir · son: {tarih_yaz(bugun)}</sub></p>")
 
 
+VITRIN_REPO = "winter-browser-releases"
+
+
 def yayin_bolumu():
-    # Kod repoları gizli; indirme dosyaları herkese açık winter-browser-releases reposunda duruyor.
+    # Gizli repoların indirmeleri winter-browser-releases'ta; açık repolar (Kalem, Pano,
+    # Voltix, Eclyra...) yayınlarını kendi sayfalarında yapıyor. İkisini de topla.
     yayinlar = []
-    for y in (api(f"repos/{KULLANICI}/winter-browser-releases/releases?per_page=30") or []):
+    for y in (api(f"repos/{KULLANICI}/{VITRIN_REPO}/releases?per_page=30") or []):
         if y.get("published_at") and not y.get("draft"):
             yayinlar.append((y["published_at"], y.get("name") or y["tag_name"], y["html_url"]))
+    for repo in (api(f"users/{KULLANICI}/repos?type=owner&per_page=100") or []):
+        if repo.get("private") or repo.get("fork") or repo.get("archived") or repo["name"] == VITRIN_REPO:
+            continue
+        for y in (api(f"repos/{KULLANICI}/{repo['name']}/releases?per_page=3") or []):
+            if y.get("published_at") and not y.get("draft") and not y.get("prerelease"):
+                surum = y.get("name") or y["tag_name"]
+                ad = surum if repo["name"].lower() in surum.lower() else f"{repo['name']} · {surum}"
+                yayinlar.append((y["published_at"], ad, y["html_url"]))
     if not yayinlar:
         return None
     yayinlar.sort(reverse=True)
