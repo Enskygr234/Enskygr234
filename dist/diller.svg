@@ -31,10 +31,10 @@ text{font-family:'Segoe UI',Inter,-apple-system,system-ui,Roboto,Helvetica,Arial
 <text class="alt m" x="768" y="50" text-anchor="end">açık repolar · kod baytı</text>
 <rect x="32" y="78" width="736" height="10" rx="5" fill="#111a33"/>
 <clipPath id="serit"><rect x="32" y="78" width="736" height="10" rx="5"/></clipPath><g clip-path="url(#serit)">
-<rect class="bar" x="32.0" y="78" width="571.2" height="10" fill="#f1e05a"/>
-<rect class="bar" x="602.6" y="78" width="39.6" height="10" fill="#A97BFF"/>
-<rect class="bar" x="641.6" y="78" width="33.4" height="10" fill="#e34c26"/>
-<rect class="bar" x="674.4" y="78" width="30.1" height="10" fill="#178600"/>
+<rect class="bar" x="32.0" y="78" width="571.3" height="10" fill="#f1e05a"/>
+<rect class="bar" x="602.7" y="78" width="39.6" height="10" fill="#A97BFF"/>
+<rect class="bar" x="641.7" y="78" width="33.4" height="10" fill="#e34c26"/>
+<rect class="bar" x="674.5" y="78" width="30.1" height="10" fill="#178600"/>
 <rect class="bar" x="703.9" y="78" width="28.9" height="10" fill="#663399"/>
 <rect class="bar" x="732.2" y="78" width="19.9" height="10" fill="#3572A5"/>
 <rect class="bar" x="751.5" y="78" width="17.1" height="10" fill="#5d6b8f"/>
