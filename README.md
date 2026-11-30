@@ -1,244 +1,55 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/afis-koyu.svg">
+  <img src="assets/afis-acik.svg" alt="Winterdeveloper: hikâyeli oyunlar, Android uygulamaları ve Windows araçları" width="100%">
+</picture>
 
-<img src="afis.svg" alt="Winterdeveloper — oyunlar, Android uygulamaları, Windows araçları ve web" width="100%">
+Merhaba, ben **Winterdeveloper**. Hikâyesi olan oyunlar ve günlük işleri kolaylaştıran Android, Windows ve web uygulamaları yapıyorum. Projelerimin çoğu Türkçe; birçoğunda kıştan, Nardugan'dan ve Türk masallarından izler var.
 
-<img src="assets/yazi.svg" alt="Hikâye odaklı 2D ve 3D oyunlar · Android uygulamaları · Electron ile Windows araçları · Minecraft modu · GitHub Actions" width="100%">
+**[Sitem](https://enskygr234.github.io/)** · **[İndirmeler](https://github.com/Enskygr234/winter-browser-releases/releases)** · **[E-posta](mailto:ensygk115@gmail.com)**
 
-<a href="https://enskygr234.github.io/"><img src="https://img.shields.io/badge/Site-enskygr234.github.io-00d4ff?style=for-the-badge&labelColor=0b1328&logo=googlechrome&logoColor=00d4ff" alt="Site"></a>
-<a href="https://github.com/Enskygr234/winter-browser-releases/releases"><img src="https://img.shields.io/badge/İndir-APK_·_EXE-a855f7?style=for-the-badge&labelColor=0b1328&logo=github&logoColor=a855f7" alt="İndirmeler"></a>
-<a href="mailto:ensygk115@gmail.com"><img src="https://img.shields.io/badge/E--posta-ensygk115@gmail.com-00d4ff?style=for-the-badge&labelColor=0b1328&logo=gmail&logoColor=00d4ff" alt="E-posta"></a>
+## Öne çıkanlar
 
-</div>
-
-<img src="assets/ayirici.svg" width="100%" height="8" alt="">
-
-## Hakkımda
-
-Ben **Winterdeveloper**. Hikâye odaklı oyunlar, Android uygulamaları, bir Minecraft modu ve küçük Windows araçları geliştiriyorum. Projelerimin çoğu Türk masallarından, kıştan ve Nardugan'dan ilham alıyor.
-
-- **Oyunlar** — 3D birinci şahıs hikâye oyunları, seçimli anlatılar, platform ve bulmaca oyunları
-- **Mobil** — Capacitor ve Jetpack Compose ile çevrimdışı çalışan Android uygulamaları
-- **Masaüstü** — Electron ile Windows için bakım, launcher ve sistem araçları
-- **Web** — tarayıcıda çalışan araçlar, açık bir Türkçe API ve Telegram botu
-- **Otomasyon** — bu profil ve istatistik kartları her gece GitHub Actions ile kendini güncelliyor
-
-<img src="assets/ayirici.svg" width="100%" height="8" alt="">
-
-## Teknolojiler
-
-<p>
-<sub><b>DİLLER</b></sub><br>
-<img src="https://img.shields.io/badge/JavaScript-0b1328?style=for-the-badge&logo=javascript&logoColor=00d4ff" alt="JavaScript">
-<img src="https://img.shields.io/badge/HTML5-0b1328?style=for-the-badge&logo=html5&logoColor=00d4ff" alt="HTML5">
-<img src="https://img.shields.io/badge/CSS3-0b1328?style=for-the-badge&logo=css&logoColor=00d4ff" alt="CSS3">
-<img src="https://img.shields.io/badge/Python-0b1328?style=for-the-badge&logo=python&logoColor=00d4ff" alt="Python">
-<img src="https://img.shields.io/badge/Kotlin-0b1328?style=for-the-badge&logo=kotlin&logoColor=00d4ff" alt="Kotlin">
-<img src="https://img.shields.io/badge/Java-0b1328?style=for-the-badge&logo=openjdk&logoColor=00d4ff" alt="Java">
-<img src="https://img.shields.io/badge/C%23-0b1328?style=for-the-badge&logo=dotnet&logoColor=00d4ff" alt="C#">
-</p>
-
-<p>
-<sub><b>ARAYÜZ VE OYUN</b></sub><br>
-<img src="https://img.shields.io/badge/React-0b1328?style=for-the-badge&logo=react&logoColor=a855f7" alt="React">
-<img src="https://img.shields.io/badge/Vite-0b1328?style=for-the-badge&logo=vite&logoColor=a855f7" alt="Vite">
-<img src="https://img.shields.io/badge/Three.js-0b1328?style=for-the-badge&logo=threedotjs&logoColor=a855f7" alt="Three.js">
-<img src="https://img.shields.io/badge/Phaser_3-0b1328?style=for-the-badge&logo=javascript&logoColor=a855f7" alt="Phaser 3">
-<img src="https://img.shields.io/badge/Fabric_·_Minecraft-0b1328?style=for-the-badge&logo=openjdk&logoColor=a855f7" alt="Fabric (Minecraft modu)">
-</p>
-
-<p>
-<sub><b>MOBİL VE MASAÜSTÜ</b></sub><br>
-<img src="https://img.shields.io/badge/Android-0b1328?style=for-the-badge&logo=android&logoColor=00d4ff" alt="Android">
-<img src="https://img.shields.io/badge/Jetpack_Compose-0b1328?style=for-the-badge&logo=jetpackcompose&logoColor=00d4ff" alt="Jetpack Compose">
-<img src="https://img.shields.io/badge/Capacitor-0b1328?style=for-the-badge&logo=capacitor&logoColor=00d4ff" alt="Capacitor">
-<img src="https://img.shields.io/badge/Electron-0b1328?style=for-the-badge&logo=electron&logoColor=00d4ff" alt="Electron">
-<img src="https://img.shields.io/badge/.NET-0b1328?style=for-the-badge&logo=dotnet&logoColor=00d4ff" alt=".NET">
-</p>
-
-<p>
-<sub><b>ALTYAPI VE ARAÇLAR</b></sub><br>
-<img src="https://img.shields.io/badge/Node.js-0b1328?style=for-the-badge&logo=nodedotjs&logoColor=a855f7" alt="Node.js">
-<img src="https://img.shields.io/badge/SQLite-0b1328?style=for-the-badge&logo=sqlite&logoColor=a855f7" alt="SQLite">
-<img src="https://img.shields.io/badge/GitHub_Actions-0b1328?style=for-the-badge&logo=githubactions&logoColor=a855f7" alt="GitHub Actions">
-<img src="https://img.shields.io/badge/Android_Studio-0b1328?style=for-the-badge&logo=androidstudio&logoColor=a855f7" alt="Android Studio">
-<img src="https://img.shields.io/badge/Telegram_Bot-0b1328?style=for-the-badge&logo=telegram&logoColor=a855f7" alt="Telegram Bot">
-</p>
-
-<img src="assets/ayirici.svg" width="100%" height="8" alt="">
-
-## GitHub İstatistikleri
-
-<img src="dist/istatistik.svg" alt="Açık repo, yayın, son bir yıldaki katkı ve commit sayısı" width="100%">
-
-<img src="dist/diller.svg" alt="En çok kullandığım diller, açık repolardaki kod baytına göre" width="100%">
-
-<img src="dist/kar-koyu.svg" alt="Son bir yılın katkı grafiği" width="100%">
-
-<sub>Kartlar kendi GitHub Actions işimle her gece yeniden çiziliyor; dış servise bağlı olmadıkları için kırılmıyor.</sub>
-
-<img src="assets/ayirici.svg" width="100%" height="8" alt="">
-
-## Proje Vitrini
-
-<table>
-<tr>
-<td colspan="2" valign="top">
-<a href="https://enskygr234.github.io/ensdewloper.github.io/son-vardiya/"><img src="img/son-vardiya.gif" alt="Son Vardiya oynanış önizlemesi" width="100%"></a>
+<a href="https://enskygr234.github.io/ensdewloper.github.io/son-vardiya/"><img src="img/son-vardiya.gif" alt="Son Vardiya: karanlık çarşıda fenerle yürürken telsizden Nevzat konuşuyor" width="100%"></a>
 
 ### [Son Vardiya](https://github.com/Enskygr234/Son-Vardiya)
-<code>3D</code> <code>Birinci şahıs</code> <code>Hikâye</code>
 
-Yıkılmasına beş gün kalan bir AVM'de gece bekçisisin; telsizdeki eski bekçinin sırrını çöz. 5 gece, 5 hatıra, 3 son.
+Yıldız Çarşısı'nın yıkılmasına beş gece kaldı. Gece bekçisi sensin, telsizin öbür ucunda ise otuz yıldır burayı bekleyen Nevzat Abi var. Beş hatıralı, üç sonlu, 3D bir hikâye oyunu.
 
-<a href="https://github.com/Enskygr234/winter-browser-releases/releases/download/wd-son-vardiya/SonVardiya.apk"><img src="https://img.shields.io/badge/APK-indir-00d4ff?style=flat-square&labelColor=0b1328&logo=android&logoColor=00d4ff" alt="APK indir"></a>
-<a href="https://enskygr234.github.io/ensdewloper.github.io/son-vardiya/"><img src="https://img.shields.io/badge/Tarayıcıda-oyna-a855f7?style=flat-square&labelColor=0b1328" alt="Tarayıcıda oyna"></a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://enskygr234.github.io/mahalle/"><img src="img/mahalle.gif" alt="Mahalle oynanış önizlemesi" width="100%"></a>
-
-### [Mahalle](https://github.com/Enskygr234/mahalle)
-<code>Seçimli hikâye</code> <code>5 son</code>
-
-1996 yazı, Akasya Sokağı: kararlarınla şekillenen bir mahalle hikâyesi.
-
-<a href="https://github.com/Enskygr234/winter-browser-releases/releases/download/wd-mahalle/Mahalle.apk"><img src="https://img.shields.io/badge/APK-indir-00d4ff?style=flat-square&labelColor=0b1328&logo=android&logoColor=00d4ff" alt="APK"></a>
-<a href="https://github.com/Enskygr234/winter-browser-releases/releases/download/wd-mahalle/Mahalle-Windows.exe"><img src="https://img.shields.io/badge/Windows-indir-00d4ff?style=flat-square&labelColor=0b1328" alt="Windows"></a>
-<a href="https://enskygr234.github.io/mahalle/"><img src="https://img.shields.io/badge/Oyna-web-a855f7?style=flat-square&labelColor=0b1328" alt="Oyna"></a>
-</td>
-<td width="50%" valign="top">
-<a href="https://enskygr234.github.io/ayazle/"><img src="img/ayazle.gif" alt="Ayazle oynanış önizlemesi" width="100%"></a>
-
-### [Ayazle](https://github.com/Enskygr234/ayazle)
-<code>Kelime oyunu</code> <code>Türkçe</code>
-
-Gizli kelimeyi 6 hakta bul, sonunda anlamını öğren.
-
-<a href="https://github.com/Enskygr234/winter-browser-releases/releases/download/wd-ayazle/Ayazle.apk"><img src="https://img.shields.io/badge/APK-indir-00d4ff?style=flat-square&labelColor=0b1328&logo=android&logoColor=00d4ff" alt="APK"></a>
-<a href="https://enskygr234.github.io/ayazle/"><img src="https://img.shields.io/badge/Oyna-web-a855f7?style=flat-square&labelColor=0b1328" alt="Oyna"></a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [Demon Academy](https://github.com/Enskygr234/demon-academy)
-<code>Phaser 3</code> <code>Capacitor</code>
-
-Piksel sanatlı, yandan kaydırmalı anime aksiyon RPG'si. Dört kahraman, beş bölüm, tek hedef: Void Gate'i kapatmak.
-</td>
-<td width="50%" valign="top">
-
-### [Eclyra: Ayın Kuyusu](https://github.com/Enskygr234/eclyra)
-<code>Electron</code> <code>Windows</code>
-
-100 basamaklı Derinlik'e in, 10 Mühürdar'ı yen, Ay Tanrıçası'nı uyandır.
-
-<a href="https://github.com/Enskygr234/eclyra/releases/latest"><img src="https://img.shields.io/badge/Windows-Setup.exe-00d4ff?style=flat-square&labelColor=0b1328" alt="Windows kurulum"></a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [LEDGER X](https://github.com/Enskygr234/LEDGER-X)
-<code>Capacitor</code> <code>SQLite</code> <code>Android</code>
-
-Fatura, teklif, müşteri ve ürün yönetimi; SQL editörü ve ER diyagramlı veritabanı stüdyosu. Çevrimdışı çalışır.
-</td>
-<td width="50%" valign="top">
-
-### [Korku Modu](https://github.com/Enskygr234/korku-modu)
-<code>Minecraft 1.21.1</code> <code>Fabric</code> <code>Java</code>
-
-Türk efsanelerinden korku modu. Albastı yalnızca ona bakmadığında yaklaşır; Nazar Boncuğu taşıyorsan sana dokunamaz.
-
-<a href="https://github.com/Enskygr234/winter-browser-releases/releases/download/wd-korku-modu/korku-modu-1.21.1.jar"><img src="https://img.shields.io/badge/Mod-.jar-a855f7?style=flat-square&labelColor=0b1328" alt="Mod indir"></a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [Winterball](https://github.com/Enskygr234/Winterball)
-<code>Android</code> <code>Canlı skor</code>
-
-Canlı skorlar, kadrolar ve 14 ligin puan durumu.
-
-<a href="https://github.com/Enskygr234/winter-browser-releases/releases/download/wd-winterball/Winterball.apk"><img src="https://img.shields.io/badge/APK-indir-00d4ff?style=flat-square&labelColor=0b1328&logo=android&logoColor=00d4ff" alt="APK"></a>
-<a href="https://enskygr234.github.io/Winterball/"><img src="https://img.shields.io/badge/Aç-web-a855f7?style=flat-square&labelColor=0b1328" alt="Web"></a>
-</td>
-<td width="50%" valign="top">
-
-### [SysMonitor](https://github.com/Enskygr234/computer-maintenance)
-<code>Electron</code> <code>Windows</code>
-
-Bilgisayarın durumunu tek yerden izle, bakımını tek tıkla yap: performans, temizlik, donanım bilgisi.
-
-<a href="https://github.com/Enskygr234/computer-maintenance/releases/latest"><img src="https://img.shields.io/badge/Windows-Setup.exe-00d4ff?style=flat-square&labelColor=0b1328" alt="Windows kurulum"></a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [Oyuncu Merkezi](https://github.com/Enskygr234/oyuncu-merkez)
-<code>React</code> <code>Vite</code> <code>Capacitor</code>
-
-Steam indirimleri, hedef fiyata inince bildirim veren istek listesi ve Minecraft sunucu durumu.
-
-<a href="https://github.com/Enskygr234/winter-browser-releases/releases/download/wd-oyuncu-merkez/oyuncu-merkezi.apk"><img src="https://img.shields.io/badge/APK-indir-00d4ff?style=flat-square&labelColor=0b1328&logo=android&logoColor=00d4ff" alt="APK"></a>
-</td>
-<td width="50%" valign="top">
-
-### [Türkçe API](https://github.com/Enskygr234/turkce-api)
-<code>API</code> <code>Açık veri</code>
-
-Sayıyı yazıya çevirme, il plaka kodları, resmi tatiller ve atasözleri.
-
-<a href="https://enskygr234.github.io/turkce-api/"><img src="https://img.shields.io/badge/Canlı-dene-a855f7?style=flat-square&labelColor=0b1328" alt="Canlı"></a>
-</td>
-</tr>
-</table>
-
-<details>
-<summary><b>Diğer oynanış önizlemeleri</b></summary>
-<br>
+[Tarayıcıda oyna](https://enskygr234.github.io/ensdewloper.github.io/son-vardiya/) · [APK indir](https://github.com/Enskygr234/winter-browser-releases/releases/download/wd-son-vardiya/SonVardiya.apk)
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://enskygr234.github.io/ensdewloper.github.io/ayaz-feneri/"><img src="img/ayaz-feneri.gif" alt="Ayaz Ata'nın Feneri" width="100%"></a>
+<a href="https://enskygr234.github.io/mahalle/"><img src="img/mahalle.gif" alt="Mahalle oyununun tanıtımı" width="100%"></a>
 
-**Ayaz Ata'nın Feneri** — Hikâyeli platform oyunu: Karakoncolos'tan yıldızları geri al.<br>
-[APK](https://github.com/Enskygr234/winter-browser-releases/releases/download/wd-ensdewloper/AyazFeneri.apk) · [Oyna](https://enskygr234.github.io/ensdewloper.github.io/ayaz-feneri/)
+### [Mahalle](https://github.com/Enskygr234/mahalle)
+
+1996 yazı, Akasya Sokağı. Seçimlerine ve kurduğun dostluklara göre beş farklı sona ulaşan bir hikâye.
+
+[Oyna](https://enskygr234.github.io/mahalle/) · [APK](https://github.com/Enskygr234/winter-browser-releases/releases/download/wd-mahalle/Mahalle.apk) · [Windows](https://github.com/Enskygr234/winter-browser-releases/releases/download/wd-mahalle/Mahalle-Windows.exe)
 </td>
 <td width="50%" valign="top">
-<a href="https://enskygr234.github.io/?q=GolHaber"><img src="img/golhaber.gif" alt="GolHaber" width="100%"></a>
+<a href="https://github.com/Enskygr234/FloatingDock"><img src="img/floatingdock.png" alt="FloatingDock'un tam ekran Başlat menüsü" width="100%"></a>
 
-**GolHaber** — Canlı skorlar, gol bildirimleri ve transfer haberleri.<br>
-[APK](https://github.com/Enskygr234/winter-browser-releases/releases/download/wd-golhaber/GolHaber.apk)
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://enskygr234.github.io/Winterball/"><img src="img/winterball.gif" alt="Winterball" width="100%"></a>
+### [FloatingDock](https://github.com/Enskygr234/FloatingDock)
 
-**Winterball** — Canlı skorlar ve puan durumu.
-</td>
-<td width="50%" valign="top">
-<a href="https://enskygr234.github.io/?q=Son%20K%C4%B1%C5%9F"><img src="img/son-kis.png" alt="Son Kış" width="100%"></a>
+Windows 10 ve 11 için yumuşak görünümlü dock, üst çubuk, tam ekran Başlat menüsü ve müzik adası.
 
-**Son Kış** — Bir Nardugan masalı: masal ruhlarını ısıt ya da yak.<br>
-[Windows için indir](https://github.com/Enskygr234/winter-browser-releases/releases/tag/wd-son-kis)
+[Son sürümü indir](https://github.com/Enskygr234/FloatingDock/releases/latest)
 </td>
 </tr>
 </table>
 
-</details>
+- **[Eclyra Asistan](https://github.com/Enskygr234/eclyra-asistan):** "Hey Eclyra" deyince uyanan, Türkçe konuşan Android sesli asistanı. [APK indir](https://github.com/Enskygr234/eclyra-asistan/releases/latest)
+- **[Kalem](https://github.com/Enskygr234/kalem):** Windows'ta seçtiğin metni düzelten, kısaltan ve çeviren yazım asistanı. Kendi Gemini API anahtarınla çalışır. [İndir](https://github.com/Enskygr234/kalem/releases/latest)
+- **[Ayazle](https://github.com/Enskygr234/ayazle):** 999 seviyeli Türkçe kelime oyunu. Kelimeyi bulunca anlamını da öğrenirsin. [Oyna](https://enskygr234.github.io/ayazle/)
+- **[Türkçe API](https://github.com/Enskygr234/turkce-api):** İller, resmî tatiller ve atasözleri için anahtar istemeyen JSON verileri. [Dene](https://enskygr234.github.io/turkce-api/)
+
+## Tüm projeler
 
 <details>
-<summary><b>Tüm projeler</b></summary>
+<summary><b>Oyunlar</b></summary>
 <br>
-
-**Oyunlar**
 
 | Proje | Açıklama |
 |---|---|
@@ -248,7 +59,7 @@ Sayıyı yazıya çevirme, il plaka kodları, resmi tatiller ve atasözleri.
 | [Demon Academy](https://github.com/Enskygr234/demon-academy) | Piksel sanatlı anime aksiyon RPG'si |
 | [Eclyra](https://github.com/Enskygr234/eclyra) | 100 katlı zindanda Ay Tanrıçası'nı uyandır |
 | [Mahalle](https://github.com/Enskygr234/mahalle) | 1996 yazında geçen seçimli hikâye · [oyna](https://enskygr234.github.io/mahalle/) |
-| [Kar Çarkı](https://github.com/Enskygr234/Kar-ark-) | 999.999.999 seviyeli Türkçe harf çarkı · [oyna](https://enskygr234.github.io/Kar-ark-/) |
+| [Kar Çarkı](https://github.com/Enskygr234/Kar-ark-) | 999.999.999 seviyeli Türkçe harf çarkı |
 | [Ayazle](https://github.com/Enskygr234/ayazle) | 6 hakta Türkçe kelime bul · [oyna](https://enskygr234.github.io/ayazle/) |
 | [Buz Kırıcı](https://github.com/Enskygr234/buz-kirici) | Kartopuyla buz bloklarını kır: 8 bölümlük tuğla kırma |
 | [Kar Birleştir](https://github.com/Enskygr234/kar-birlestir) | 2048 tarzı: kar tanesinden Ayaz Ata'ya |
@@ -258,7 +69,11 @@ Sayıyı yazıya çevirme, il plaka kodları, resmi tatiller ve atasözleri.
 | [Ayaz Ata'nın Feneri](https://enskygr234.github.io/ensdewloper.github.io/ayaz-feneri/) · [Son Kış](https://enskygr234.github.io/?q=Son%20K%C4%B1%C5%9F) · [Kayıp Fener](https://enskygr234.github.io/?q=Kay%C4%B1p%20Fener) | Platform ve masal oyunları |
 | [Korku Modu](https://github.com/Enskygr234/korku-modu) | Minecraft için Türk efsaneleri korku modu |
 
-**Android uygulamaları**
+</details>
+
+<details>
+<summary><b>Android uygulamaları</b></summary>
+<br>
 
 | Proje | Açıklama |
 |---|---|
@@ -276,7 +91,11 @@ Sayıyı yazıya çevirme, il plaka kodları, resmi tatiller ve atasözleri.
 | [LifeOS](https://github.com/Enskygr234/lifeos-android) | Görev, hedef, alışkanlık ve not yönetimi, çevrimdışı |
 | [EduVerse AI](https://github.com/Enskygr234/eduverse-ai) | Yapay zekâ destekli, oyunlaştırılmış öğrenme platformu |
 
-**Windows araçları**
+</details>
+
+<details>
+<summary><b>Windows araçları</b></summary>
+<br>
 
 | Proje | Açıklama |
 |---|---|
@@ -294,7 +113,11 @@ Sayıyı yazıya çevirme, il plaka kodları, resmi tatiller ve atasözleri.
 | [Buz Arşiv](https://enskygr234.github.io/?q=Buz%20Ar%C5%9Fiv) · [Ayaz Launcher](https://enskygr234.github.io/?q=Ayaz%20Launcher) · [Masaüstü Kar](https://enskygr234.github.io/?q=Masa%C3%BCst%C3%BC%20Kar) · [Klavye Ayazı](https://enskygr234.github.io/?q=Klavye%20Ayaz%C4%B1) | Küçük kış temalı masaüstü araçları |
 | [Hazır .exe dosyaları](https://github.com/Enskygr234/indirmeler) | Windows uygulamalarımın indirmeleri |
 
-**Web, API ve botlar**
+</details>
+
+<details>
+<summary><b>Web, API ve botlar</b></summary>
+<br>
 
 | Proje | Açıklama |
 |---|---|
@@ -312,46 +135,40 @@ Sayıyı yazıya çevirme, il plaka kodları, resmi tatiller ve atasözleri.
 
 </details>
 
-<img src="assets/ayirici.svg" width="100%" height="8" alt="">
+## Kullandıklarım
 
-## Son Yayınlar
+- **Diller:** JavaScript, Python, Kotlin, Java, C#, HTML ve CSS
+- **Oyun ve arayüz:** Three.js, Phaser 3, React, Vite, Fabric (Minecraft)
+- **Mobil ve masaüstü:** Jetpack Compose, Capacitor, Electron, .NET / WPF
+- **Altyapı:** Node.js, SQLite, GitHub Actions
+
+## Son yayınlar
 
 <!-- YAYIN:BASLA -->
 | Yayın | Tarih |
 |---|---|
-| [**eclyra-asistan · Eclyra Asistan 1.0.6**](https://github.com/Enskygr234/eclyra-asistan/releases/tag/v1.0.6) | 28 Kasım 2026 |
-| [**eduverse-ai · EduVerse AI · build 5**](https://github.com/Enskygr234/eduverse-ai/releases/tag/build-5) | 16 Kasım 2026 |
-| [**eduverse-ai · EduVerse AI · build 3**](https://github.com/Enskygr234/eduverse-ai/releases/tag/build-3) | 16 Kasım 2026 |
-| [**FloatingDock 1.5.0**](https://github.com/Enskygr234/FloatingDock/releases/tag/v1.5.0) | 11 Kasım 2026 |
-| [**Kalem 1.0.0**](https://github.com/Enskygr234/kalem/releases/tag/v1.0.0) | 9 Kasım 2026 |
+| [Eclyra Asistan 1.0.6](https://github.com/Enskygr234/eclyra-asistan/releases/tag/v1.0.6) | 28 Kasım 2026 |
+| [EduVerse AI · build 5](https://github.com/Enskygr234/eduverse-ai/releases/tag/build-5) | 16 Kasım 2026 |
+| [FloatingDock 1.5.0](https://github.com/Enskygr234/FloatingDock/releases/tag/v1.5.0) | 11 Kasım 2026 |
+| [Kalem 1.0.0](https://github.com/Enskygr234/kalem/releases/tag/v1.0.0) | 9 Kasım 2026 |
+| [Adlandır 1.0.0](https://github.com/Enskygr234/adlandir/releases/tag/v1.0.0) | 9 Kasım 2026 |
 
 <sub>Hepsi ve daha fazlası: [enskygr234.github.io](https://enskygr234.github.io/)</sub>
 <!-- YAYIN:BITIS -->
 
-<img src="assets/ayirici.svg" width="100%" height="8" alt="">
+## GitHub'da
 
-## İletişim
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="dist/ozet-koyu.svg">
+  <img src="dist/ozet-acik.svg" alt="Açık repo, son bir yıldaki katkı ve dil sayısı ile açık repolardaki dillerin oranı" width="100%">
+</picture>
 
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="dist/kar-koyu.svg">
+  <img src="dist/kar-acik.svg" alt="Son bir yılın üzerine kar yağan katkı grafiği" width="100%">
+</picture>
 
-<a href="https://enskygr234.github.io/"><img src="https://img.shields.io/badge/Web_sitesi-0b1328?style=for-the-badge&logo=googlechrome&logoColor=00d4ff" alt="Web sitesi"></a>
-<a href="mailto:ensygk115@gmail.com"><img src="https://img.shields.io/badge/E--posta-0b1328?style=for-the-badge&logo=gmail&logoColor=00d4ff" alt="E-posta"></a>
-<a href="https://github.com/Enskygr234"><img src="https://img.shields.io/badge/GitHub-0b1328?style=for-the-badge&logo=github&logoColor=a855f7" alt="GitHub"></a>
-<a href="https://github.com/Enskygr234/winter-browser-releases/releases"><img src="https://img.shields.io/badge/İndirmeler-0b1328?style=for-the-badge&logo=android&logoColor=a855f7" alt="İndirmeler"></a>
-<!--
-  Sosyal medya hesaplarını eklemek için aşağıdaki satırların başındaki ve sonundaki yorum işaretlerini kaldırıp
-  KULLANICI_ADI kısmını kendi kullanıcı adınla değiştir:
-<a href="https://www.linkedin.com/in/KULLANICI_ADI"><img src="https://img.shields.io/badge/LinkedIn-0b1328?style=for-the-badge&logo=linkedin&logoColor=00d4ff" alt="LinkedIn"></a>
-<a href="https://x.com/KULLANICI_ADI"><img src="https://img.shields.io/badge/X-0b1328?style=for-the-badge&logo=x&logoColor=00d4ff" alt="X"></a>
-<a href="https://www.instagram.com/KULLANICI_ADI"><img src="https://img.shields.io/badge/Instagram-0b1328?style=for-the-badge&logo=instagram&logoColor=a855f7" alt="Instagram"></a>
-<a href="https://www.youtube.com/@KULLANICI_ADI"><img src="https://img.shields.io/badge/YouTube-0b1328?style=for-the-badge&logo=youtube&logoColor=a855f7" alt="YouTube"></a>
--->
-
-<sub>Açık repolarımın hepsi <a href="LICENSE">MIT lisansı</a> ile paylaşılıyor: lisans ve telif notunu koruduğun sürece kullanabilir, değiştirebilir, dağıtabilirsin.</sub>
-
-</div>
-
-<img src="assets/ayirici.svg" width="100%" height="8" alt="">
+<sub>Kartları her gece GitHub Actions yeniliyor. Dil oranları açık repolardaki kod miktarına göre hesaplanıyor. Lisans bilgisi her projenin kendi reposunda.</sub>
 
 <!-- KIS:BASLA -->
 <p align="center"><sub>Nardugan'a (kış gündönümü) <b>21 gün</b> kaldı &nbsp;<code>▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▱</code><br>Her gün kendiliğinden güncellenir · son: 30 Kasım 2026</sub></p>

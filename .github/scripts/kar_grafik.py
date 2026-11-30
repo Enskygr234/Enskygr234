@@ -22,15 +22,14 @@ AYLAR = ["Oca", "Şub", "Mar", "Nis", "May", "Haz", "Tem", "Ağu", "Eyl", "Eki",
 
 TEMALAR = {
     "acik": {
-        "zemin": "#f6fbff", "yazi": "#3b5b78", "soluk": "#8aa4bb",
-        "seviye": ["#e3edf5", "#b9dcf2", "#7cc0ea", "#3d97d3", "#1d5f99"],
+        "zemin": "#f5fafd", "yazi": "#12344a", "soluk": "#4a6b80", "kenar": "#cfe0eb",
+        "seviye": ["#e1ecf3", "#b5d5e8", "#7db3d3", "#3f86b0", "#1b557a"],
         "kar": "#ffffff", "kar_kenar": "#b8cfe0", "tane": "#8fb6d6",
     },
     "koyu": {
-        # Neon tema: koyu lacivert zemin, mavi → mor seviyeler
-        "zemin": "#070c1c", "yazi": "#e6edf7", "soluk": "#7d8aa6", "kenar": "#18244a",
-        "seviye": ["#111a33", "#123c6b", "#1f6fd1", "#00d4ff", "#b57bff"],
-        "kar": "#e8f7ff", "kar_kenar": "#e8f7ff", "tane": "#bfefff",
+        "zemin": "#0f2033", "yazi": "#eef6fa", "soluk": "#9db8c9", "kenar": "#24405a",
+        "seviye": ["#1a3147", "#27557a", "#3d86b3", "#74b9dc", "#ffb35c"],
+        "kar": "#f3f9fc", "kar_kenar": "#f3f9fc", "tane": "#d6e8f2",
     },
 }
 SEVIYE_ADLARI = {"NONE": 0, "FIRST_QUARTILE": 1, "SECOND_QUARTILE": 2, "THIRD_QUARTILE": 3, "FOURTH_QUARTILE": 4}

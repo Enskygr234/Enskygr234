@@ -48,6 +48,14 @@ def kis_bolumu(bugun):
             f"Her gün kendiliğinden güncellenir · son: {tarih_yaz(bugun)}</sub></p>")
 
 
+TURKCE = str.maketrans("çğıöşüÇĞİÖŞÜ", "cgiosuCGIOSU")
+
+
+def sade(metin):
+    """Adları karşılaştırmak için: Türkçe harfleri sadeleştirir, boşluk ve işaretleri atar."""
+    return re.sub(r"[\W_]", "", metin.translate(TURKCE).lower())
+
+
 VITRIN_REPO = "winter-browser-releases"
 
 
@@ -61,18 +69,19 @@ def yayin_bolumu():
     for repo in (api(f"users/{KULLANICI}/repos?type=owner&per_page=100") or []):
         if repo.get("private") or repo.get("fork") or repo.get("archived") or repo["name"] == VITRIN_REPO:
             continue
-        for y in (api(f"repos/{KULLANICI}/{repo['name']}/releases?per_page=3") or []):
+        for y in (api(f"repos/{KULLANICI}/{repo['name']}/releases?per_page=5") or []):
             if y.get("published_at") and not y.get("draft") and not y.get("prerelease"):
                 surum = y.get("name") or y["tag_name"]
-                ad = surum if repo["name"].lower() in surum.lower() else f"{repo['name']} · {surum}"
+                ad = surum if sade(repo["name"]) in sade(surum) else f"{repo['name']} · {surum}"
                 yayinlar.append((y["published_at"], ad, y["html_url"]))
+                break  # her projeden yalnızca en yeni yayın
     if not yayinlar:
         return None
     yayinlar.sort(reverse=True)
     satirlar = ["| Yayın | Tarih |", "|---|---|"]
     for zaman, ad, link in yayinlar[:5]:
         gun = dt.datetime.fromisoformat(zaman.replace("Z", "+00:00")).astimezone(TR).date()
-        satirlar.append(f"| [**{ad}**]({link}) | {tarih_yaz(gun)} |")
+        satirlar.append(f"| [{ad}]({link}) | {tarih_yaz(gun)} |")
     satirlar.append("")
     satirlar.append("<sub>Hepsi ve daha fazlası: [enskygr234.github.io](https://enskygr234.github.io/)</sub>")
     return "\n".join(satirlar)
