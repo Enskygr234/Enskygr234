@@ -392,7 +392,7 @@
 <rect x="748" y="104" width="11" height="11" rx="2.5" fill="#b5d5e8"/>
 <rect x="748" y="118" width="11" height="11" rx="2.5" fill="#e1ecf3"/>
 <rect x="762" y="34" width="11" height="11" rx="2.5" fill="#7db3d3"/>
-<rect x="762" y="48" width="11" height="11" rx="2.5" fill="#e1ecf3"/>
+<rect x="762" y="48" width="11" height="11" rx="2.5" fill="#b5d5e8"/>
 <rect class="kirag" style="animation-delay:1.09s" x="34" y="34" width="11" height="11" rx="2.5"/>
 <rect class="kirag" style="animation-delay:0.59s" x="34" y="48" width="11" height="11" rx="2.5"/>
 <rect class="kirag" style="animation-delay:0.44s" x="34" y="62" width="11" height="11" rx="2.5"/>
@@ -758,7 +758,7 @@
 <rect class="ortu" style="animation-delay:13.78s" x="747.5" y="103" width="12" height="3" rx="1.5"/>
 <rect class="kirag" style="animation-delay:14.07s" x="748" y="118" width="11" height="11" rx="2.5"/>
 <rect class="ortu" style="animation-delay:15.00s" x="761.5" y="33" width="12" height="4" rx="2.0"/>
-<rect class="kirag" style="animation-delay:13.10s" x="762" y="48" width="11" height="11" rx="2.5"/>
+<rect class="ortu" style="animation-delay:13.10s" x="761.5" y="47" width="12" height="3" rx="1.5"/>
 <circle class="tane" cx="685.4" cy="0" r="1.8" opacity="0.92" style="--sx:26px;animation-duration:11.1s;animation-delay:-10.3s"/>
 <circle class="tane" cx="741.3" cy="0" r="2.2" opacity="0.55" style="--sx:7px;animation-duration:10.1s;animation-delay:-7.1s"/>
 <circle class="tane" cx="775.7" cy="0" r="1.5" opacity="0.56" style="--sx:-35px;animation-duration:9.3s;animation-delay:-6.5s"/>
@@ -849,7 +849,7 @@
 <circle class="tane" cx="133.6" cy="0" r="1" opacity="0.95" style="--sx:18px;animation-duration:12.7s;animation-delay:-3.8s"/>
 <circle class="tane" cx="206.8" cy="0" r="2.2" opacity="0.67" style="--sx:-5px;animation-duration:6.5s;animation-delay:-1.8s"/>
 <circle class="tane" cx="314.6" cy="0" r="1.2" opacity="0.86" style="--sx:4px;animation-duration:14.1s;animation-delay:-4.5s"/>
-<text class="b" x="34" y="156">Son bir yılda 313 katkı</text>
+<text class="b" x="34" y="156">Son bir yılda 314 katkı</text>
 <text class="y" x="634" y="156">Az</text>
 <rect x="662" y="146" width="11" height="11" rx="2.5" fill="#e1ecf3"/>
 <rect x="676" y="146" width="11" height="11" rx="2.5" fill="#b5d5e8"/>
