@@ -159,6 +159,8 @@ Albastı yalnızca ona bakmadığında yaklaşır. Nazar Boncuğu taşıyorsan s
 
 | Proje | Açıklama |
 |---|---|
+| [Fener Yolu](https://github.com/Enskygr234/fener-yolu) | Aynaları çevir, ışığı bütün fenerlere ulaştır · [oyna](https://enskygr234.github.io/fener-yolu/) |
+| [Buz Diski](https://github.com/Enskygr234/buz-diski) | Bilgisayara ya da arkadaşına karşı buz üstünde disk oyunu · [oyna](https://enskygr234.github.io/buz-diski/) |
 | [Son Vardiya](https://github.com/Enskygr234/Son-Vardiya) | Terk edilmiş AVM'de 3D gece bekçisi hikâyesi |
 | [Son Tren](https://github.com/Enskygr234/Son-Tren) | Gece treninde hafızasız uyan, boş biletin sırrını çöz · [oyna](https://enskygr234.github.io/Son-Tren/) |
 | [Karanlık Ev](https://github.com/Enskygr234/karanlik-ev) | Fenerle 3 anahtarı bul, hayaletten kaç: 3D korku |
@@ -205,6 +207,8 @@ Albastı yalnızca ona bakmadığında yaklaşır. Nazar Boncuğu taşıyorsan s
 
 | Proje | Açıklama |
 |---|---|
+| [Klasör Düzenle](https://github.com/Enskygr234/klasor-duzenle) | Dosyaları türüne göre ayırır, yaptığını geri alabilir (Python) |
+| [Kopya Bul](https://github.com/Enskygr234/kopya-bul) | İçeriği aynı olan dosyaları bulur, hiçbir şeyi silmez (Python) |
 | [SysMonitor](https://github.com/Enskygr234/computer-maintenance) | Bilgisayar durumu ve tek tık bakım |
 | [SA Garage](https://github.com/Enskygr234/sa-garage) | San Andreas launcher ve mod yöneticisi |
 | [PC Cep Asistanı](https://github.com/Enskygr234/pc-cep-asistani) | Kurulumsuz sistem bilgisi ve tanılama |
@@ -227,6 +231,11 @@ Albastı yalnızca ona bakmadığında yaklaşır. Nazar Boncuğu taşıyorsan s
 
 | Proje | Açıklama |
 |---|---|
+| [Kar Küresi](https://github.com/Enskygr234/kar-kuresi) | Salla, kar yağsın; sahnesini ve yazısını değiştir · [aç](https://enskygr234.github.io/kar-kuresi/) |
+| [Ocak Başı](https://github.com/Enskygr234/ocak-basi) | Ateş, rüzgâr, yağmur, dalga ve saat seslerini karıştır · [aç](https://enskygr234.github.io/ocak-basi/) |
+| [Masal Makinesi](https://github.com/Enskygr234/masal-makinesi) | Her seferinde yeni bir Türkçe masal kurar · [aç](https://enskygr234.github.io/masal-makinesi/) |
+| [Metin Ölçer](https://github.com/Enskygr234/metin-olcer) | Türkçe metnin okunabilirliğini ve okuma süresini ölçer · [aç](https://enskygr234.github.io/metin-olcer/) |
+| [Kış Paleti](https://github.com/Enskygr234/kis-paleti) | Kontrast kontrollü renk paletleri üretir · [aç](https://enskygr234.github.io/kis-paleti/) |
 | [Türkçe API](https://github.com/Enskygr234/turkce-api) | Sayıyı yazıya çevirme, il plaka kodları, resmi tatiller, atasözleri · [canlı](https://enskygr234.github.io/turkce-api/) |
 | [Nöbetçi Eczane](https://github.com/Enskygr234/Nobet-ecza) | 81 ilde nöbetçi eczaneler, günde 2 kez güncellenir |
 | [WinterM-himmat](https://github.com/Enskygr234/WinterM-himmat) | Python ile Telegram botu |
