@@ -1,27 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 218" width="800" height="218" role="img" aria-label="60 açık repo, son bir yılda 314 katkı, 14 dil. JavaScript %77.5, Kotlin %5.3, HTML %4.5, C# %4.0, CSS %3.8, Python %2.6, Diğer %2.2">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 262" width="800" height="262" role="img" aria-label="60 açık repo, son bir yılda 314 katkı, 14 dil. JavaScript %77.5, Kotlin %5.3, HTML %4.5, C# %4.0, CSS %3.8, Python %2.6, Diğer %2.2">
 <style>
 text{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif;fill:#4a6b80;font-size:15px}
-.s{font-size:34px;font-weight:700;fill:#12344a}
 .d{fill:#12344a;font-weight:600}
+.gir{opacity:0;animation:gir .8s ease-out forwards}
+@keyframes gir{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.serit{transform-origin:32px 0;animation:ac 1.6s cubic-bezier(.2,.8,.2,1) both}
+@keyframes ac{from{transform:scaleX(0)}to{transform:none}}
+.tane{transform-box:fill-box;transform-origin:center;animation:don 20s linear infinite}
+@keyframes don{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.gir,.serit,.tane{animation:none;opacity:1}}
 </style>
-<rect x=".5" y=".5" width="799" height="217" rx="12" fill="#f5fafd" stroke="#cfe0eb"/>
-<text class="s" x="32" y="58">60</text><text x="32" y="82">açık repo</text>
-<text class="s" x="282" y="58">314</text><text x="282" y="82">son 1 yılda katkı</text>
-<text class="s" x="532" y="58">14</text><text x="532" y="82">kullanılan dil</text>
-<clipPath id="serit"><rect x="32" y="106" width="736" height="12" rx="6"/></clipPath><g clip-path="url(#serit)">
-<rect x="32.0" y="106" width="570.7" height="12" fill="#f1e05a" stroke="#f5fafd" stroke-width="1"/>
-<rect x="602.7" y="106" width="39.0" height="12" fill="#A97BFF" stroke="#f5fafd" stroke-width="1"/>
-<rect x="641.7" y="106" width="32.8" height="12" fill="#e34c26" stroke="#f5fafd" stroke-width="1"/>
-<rect x="674.5" y="106" width="29.5" height="12" fill="#178600" stroke="#f5fafd" stroke-width="1"/>
-<rect x="703.9" y="106" width="28.3" height="12" fill="#663399" stroke="#f5fafd" stroke-width="1"/>
-<rect x="732.2" y="106" width="19.3" height="12" fill="#3572A5" stroke="#f5fafd" stroke-width="1"/>
-<rect x="751.5" y="106" width="16.5" height="12" fill="#9db4c3" stroke="#f5fafd" stroke-width="1"/>
-</g>
-<circle cx="38" cy="147" r="6" fill="#f1e05a" stroke="#cfe0eb"/><text x="52" y="152"><tspan class="d">JavaScript</tspan> %77.5</text>
-<circle cx="225" cy="147" r="6" fill="#A97BFF" stroke="#cfe0eb"/><text x="239" y="152"><tspan class="d">Kotlin</tspan> %5.3</text>
-<circle cx="412" cy="147" r="6" fill="#e34c26" stroke="#cfe0eb"/><text x="426" y="152"><tspan class="d">HTML</tspan> %4.5</text>
-<circle cx="599" cy="147" r="6" fill="#178600" stroke="#cfe0eb"/><text x="613" y="152"><tspan class="d">C#</tspan> %4.0</text>
-<circle cx="38" cy="179" r="6" fill="#663399" stroke="#cfe0eb"/><text x="52" y="184"><tspan class="d">CSS</tspan> %3.8</text>
-<circle cx="225" cy="179" r="6" fill="#3572A5" stroke="#cfe0eb"/><text x="239" y="184"><tspan class="d">Python</tspan> %2.6</text>
-<circle cx="412" cy="179" r="6" fill="#9db4c3" stroke="#cfe0eb"/><text x="426" y="184"><tspan class="d">Diğer</tspan> %2.2</text>
+<rect x=".5" y=".5" width="799" height="261" rx="12" fill="#f5fafd" stroke="#cfe0eb"/>
+<g class="gir" style="animation-delay:0.00s"><rect x="32" y="28" width="236" height="92" rx="12" fill="#ffffff" stroke="#cfe0eb"/><text x="52" y="74" style="font-size:38px;font-weight:700;fill:#b35900">60</text><text x="52" y="102">açık repo</text><g transform="translate(232 64)"><g class="tane" stroke="#b35900" stroke-width="2" stroke-linecap="round" fill="none" opacity=".75"><path transform="rotate(0)" d="M0 0V-17M0 -10l-5 -5M0 -10l5 -5"/><path transform="rotate(60)" d="M0 0V-17M0 -10l-5 -5M0 -10l5 -5"/><path transform="rotate(120)" d="M0 0V-17M0 -10l-5 -5M0 -10l5 -5"/><path transform="rotate(180)" d="M0 0V-17M0 -10l-5 -5M0 -10l5 -5"/><path transform="rotate(240)" d="M0 0V-17M0 -10l-5 -5M0 -10l5 -5"/><path transform="rotate(300)" d="M0 0V-17M0 -10l-5 -5M0 -10l5 -5"/></g></g></g>
+<g class="gir" style="animation-delay:0.15s"><rect x="282" y="28" width="236" height="92" rx="12" fill="#ffffff" stroke="#cfe0eb"/><text x="302" y="74" style="font-size:38px;font-weight:700;fill:#14709b">314</text><text x="302" y="102">son 1 yılda katkı</text><g transform="translate(482 64)"><g class="tane" stroke="#14709b" stroke-width="2" stroke-linecap="round" fill="none" opacity=".75"><path transform="rotate(0)" d="M0 0V-17M0 -10l-5 -5M0 -10l5 -5"/><path transform="rotate(60)" d="M0 0V-17M0 -10l-5 -5M0 -10l5 -5"/><path transform="rotate(120)" d="M0 0V-17M0 -10l-5 -5M0 -10l5 -5"/><path transform="rotate(180)" d="M0 0V-17M0 -10l-5 -5M0 -10l5 -5"/><path transform="rotate(240)" d="M0 0V-17M0 -10l-5 -5M0 -10l5 -5"/><path transform="rotate(300)" d="M0 0V-17M0 -10l-5 -5M0 -10l5 -5"/></g></g></g>
+<g class="gir" style="animation-delay:0.30s"><rect x="532" y="28" width="236" height="92" rx="12" fill="#ffffff" stroke="#cfe0eb"/><text x="552" y="74" style="font-size:38px;font-weight:700;fill:#0f7a55">14</text><text x="552" y="102">kullanılan dil</text><g transform="translate(732 64)"><g class="tane" stroke="#0f7a55" stroke-width="2" stroke-linecap="round" fill="none" opacity=".75"><path transform="rotate(0)" d="M0 0V-17M0 -10l-5 -5M0 -10l5 -5"/><path transform="rotate(60)" d="M0 0V-17M0 -10l-5 -5M0 -10l5 -5"/><path transform="rotate(120)" d="M0 0V-17M0 -10l-5 -5M0 -10l5 -5"/><path transform="rotate(180)" d="M0 0V-17M0 -10l-5 -5M0 -10l5 -5"/><path transform="rotate(240)" d="M0 0V-17M0 -10l-5 -5M0 -10l5 -5"/><path transform="rotate(300)" d="M0 0V-17M0 -10l-5 -5M0 -10l5 -5"/></g></g></g>
+<clipPath id="serit"><rect x="32" y="144" width="736" height="16" rx="8"/></clipPath><g clip-path="url(#serit)"><g class="serit">
+<rect x="32.0" y="144" width="570.7" height="16" fill="#f1e05a" stroke="#f5fafd" stroke-width="1"/>
+<rect x="602.7" y="144" width="39.0" height="16" fill="#A97BFF" stroke="#f5fafd" stroke-width="1"/>
+<rect x="641.7" y="144" width="32.8" height="16" fill="#e34c26" stroke="#f5fafd" stroke-width="1"/>
+<rect x="674.5" y="144" width="29.5" height="16" fill="#178600" stroke="#f5fafd" stroke-width="1"/>
+<rect x="703.9" y="144" width="28.3" height="16" fill="#663399" stroke="#f5fafd" stroke-width="1"/>
+<rect x="732.2" y="144" width="19.3" height="16" fill="#3572A5" stroke="#f5fafd" stroke-width="1"/>
+<rect x="751.5" y="144" width="16.5" height="16" fill="#9db4c3" stroke="#f5fafd" stroke-width="1"/>
+</g></g>
+<circle cx="38" cy="189" r="6" fill="#f1e05a" stroke="#cfe0eb"/><text x="52" y="194"><tspan class="d">JavaScript</tspan> %77.5</text>
+<circle cx="225" cy="189" r="6" fill="#A97BFF" stroke="#cfe0eb"/><text x="239" y="194"><tspan class="d">Kotlin</tspan> %5.3</text>
+<circle cx="412" cy="189" r="6" fill="#e34c26" stroke="#cfe0eb"/><text x="426" y="194"><tspan class="d">HTML</tspan> %4.5</text>
+<circle cx="599" cy="189" r="6" fill="#178600" stroke="#cfe0eb"/><text x="613" y="194"><tspan class="d">C#</tspan> %4.0</text>
+<circle cx="38" cy="223" r="6" fill="#663399" stroke="#cfe0eb"/><text x="52" y="228"><tspan class="d">CSS</tspan> %3.8</text>
+<circle cx="225" cy="223" r="6" fill="#3572A5" stroke="#cfe0eb"/><text x="239" y="228"><tspan class="d">Python</tspan> %2.6</text>
+<circle cx="412" cy="223" r="6" fill="#9db4c3" stroke="#cfe0eb"/><text x="426" y="228"><tspan class="d">Diğer</tspan> %2.2</text>
 </svg>

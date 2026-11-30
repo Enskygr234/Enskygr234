@@ -3,19 +3,36 @@
   <img src="assets/afis-acik.svg" alt="Winterdeveloper: hikâyeli oyunlar, Android uygulamaları ve Windows araçları" width="100%">
 </picture>
 
-Merhaba, ben **Winterdeveloper**. Hikâyesi olan oyunlar ve günlük işleri kolaylaştıran Android, Windows ve web uygulamaları yapıyorum. Projelerimin çoğu Türkçe; birçoğunda kıştan, Nardugan'dan ve Türk masallarından izler var.
+<div align="center">
 
-**[Sitem](https://enskygr234.github.io/)** · **[İndirmeler](https://github.com/Enskygr234/winter-browser-releases/releases)** · **[E-posta](mailto:ensygk115@gmail.com)**
+<a href="https://enskygr234.github.io/"><img src="https://img.shields.io/badge/Sitem-14709b?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Sitem"></a> <a href="https://github.com/Enskygr234/winter-browser-releases/releases"><img src="https://img.shields.io/badge/%C4%B0ndirmeler-0f7a55?style=for-the-badge&logo=github&logoColor=white" alt="İndirmeler"></a> <a href="mailto:ensygk115@gmail.com"><img src="https://img.shields.io/badge/E--posta-a34f00?style=for-the-badge&logo=gmail&logoColor=white" alt="E-posta"></a>
 
-## Öne çıkanlar
+</div>
+
+## ❄️ Merhaba, ben Winterdeveloper
+
+Hikâyesi olan oyunlar ve günlük işleri kolaylaştıran uygulamalar yapıyorum. Projelerimin çoğu Türkçe; birçoğunda kıştan, Nardugan'dan ve Türk masallarından izler var.
+
+- 🎮 **Oyunlar:** 3D hikâye oyunları, seçimli anlatılar, platform ve kelime oyunları
+- 📱 **Android:** sesli asistan, canlı skor, kod editörü ve daha fazlası
+- 🪟 **Windows:** masaüstünü özelleştiren ve işleri hızlandıran araçlar
+- 🌐 **Web:** tarayıcı oyunları, Türkçe API ve küçük araçlar
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ayrac-koyu.svg">
+  <img src="assets/ayrac-acik.svg" alt="" width="100%">
+</picture>
+
+## 🎮 Proje vitrini
 
 <a href="https://enskygr234.github.io/ensdewloper.github.io/son-vardiya/"><img src="img/son-vardiya.gif" alt="Son Vardiya: karanlık çarşıda fenerle yürürken telsizden Nevzat konuşuyor" width="100%"></a>
 
-### [Son Vardiya](https://github.com/Enskygr234/Son-Vardiya)
+### 🔦 [Son Vardiya](https://github.com/Enskygr234/Son-Vardiya)
+<code>3D</code> <code>Birinci şahıs</code> <code>5 gece</code> <code>5 hatıra</code> <code>3 son</code>
 
-Yıldız Çarşısı'nın yıkılmasına beş gece kaldı. Gece bekçisi sensin, telsizin öbür ucunda ise otuz yıldır burayı bekleyen Nevzat Abi var. Beş hatıralı, üç sonlu, 3D bir hikâye oyunu.
+Yıldız Çarşısı'nın yıkılmasına beş gece kaldı. Gece bekçisi sensin, telsizin öbür ucunda ise otuz yıldır burayı bekleyen Nevzat Abi var.
 
-[Tarayıcıda oyna](https://enskygr234.github.io/ensdewloper.github.io/son-vardiya/) · [APK indir](https://github.com/Enskygr234/winter-browser-releases/releases/download/wd-son-vardiya/SonVardiya.apk)
+<a href="https://enskygr234.github.io/ensdewloper.github.io/son-vardiya/"><img src="https://img.shields.io/badge/Taray%C4%B1c%C4%B1da%20oyna-14709b?style=flat-square" alt="Tarayıcıda oyna"></a> <a href="https://github.com/Enskygr234/winter-browser-releases/releases/download/wd-son-vardiya/SonVardiya.apk"><img src="https://img.shields.io/badge/APK%20indir-0f7a55?style=flat-square&logo=android&logoColor=white" alt="APK indir"></a>
 
 <table>
 <tr>
@@ -23,32 +40,121 @@ Yıldız Çarşısı'nın yıkılmasına beş gece kaldı. Gece bekçisi sensin,
 <a href="https://enskygr234.github.io/mahalle/"><img src="img/mahalle.gif" alt="Mahalle oyununun tanıtımı" width="100%"></a>
 
 ### [Mahalle](https://github.com/Enskygr234/mahalle)
+<code>Seçimli hikâye</code> <code>5 son</code>
 
-1996 yazı, Akasya Sokağı. Seçimlerine ve kurduğun dostluklara göre beş farklı sona ulaşan bir hikâye.
+1996 yazı, Akasya Sokağı. Seçimlerin ve dostlukların hikâyenin sonunu belirliyor.
 
-[Oyna](https://enskygr234.github.io/mahalle/) · [APK](https://github.com/Enskygr234/winter-browser-releases/releases/download/wd-mahalle/Mahalle.apk) · [Windows](https://github.com/Enskygr234/winter-browser-releases/releases/download/wd-mahalle/Mahalle-Windows.exe)
+<a href="https://enskygr234.github.io/mahalle/"><img src="https://img.shields.io/badge/Oyna-14709b?style=flat-square" alt="Oyna"></a> <a href="https://github.com/Enskygr234/winter-browser-releases/releases/download/wd-mahalle/Mahalle.apk"><img src="https://img.shields.io/badge/APK%20indir-0f7a55?style=flat-square&logo=android&logoColor=white" alt="APK indir"></a> <a href="https://github.com/Enskygr234/winter-browser-releases/releases/download/wd-mahalle/Mahalle-Windows.exe"><img src="https://img.shields.io/badge/Windows%20i%C3%A7in%20indir-a34f00?style=flat-square" alt="Windows için indir"></a>
 </td>
+<td width="50%" valign="top">
+<a href="https://enskygr234.github.io/ensdewloper.github.io/ayaz-feneri/"><img src="img/ayaz-feneri.gif" alt="Ayaz Ata'nın Feneri oynanışı" width="100%"></a>
+
+### [Ayaz Ata'nın Feneri](https://enskygr234.github.io/ensdewloper.github.io/ayaz-feneri/)
+<code>Platform</code> <code>Hikâye</code>
+
+Karakoncolos'un çaldığı yıldızları geri al.
+
+<a href="https://enskygr234.github.io/ensdewloper.github.io/ayaz-feneri/"><img src="https://img.shields.io/badge/Oyna-14709b?style=flat-square" alt="Oyna"></a> <a href="https://github.com/Enskygr234/winter-browser-releases/releases/download/wd-ensdewloper/AyazFeneri.apk"><img src="https://img.shields.io/badge/APK%20indir-0f7a55?style=flat-square&logo=android&logoColor=white" alt="APK indir"></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://enskygr234.github.io/?q=Son%20K%C4%B1%C5%9F"><img src="img/son-kis.png" alt="Son Kış ana menüsü: karlı köy ve ateş başındaki iki karakter" width="100%"></a>
+
+### [Son Kış](https://enskygr234.github.io/?q=Son%20K%C4%B1%C5%9F)
+<code>Piksel sanatı</code> <code>RPG</code> <code>C#</code>
+
+Bir Nardugan masalı: masal ruhlarını ısıt ya da yak.
+
+<a href="https://github.com/Enskygr234/winter-browser-releases/releases/tag/wd-son-kis"><img src="https://img.shields.io/badge/Windows%20i%C3%A7in%20indir-a34f00?style=flat-square" alt="Windows için indir"></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://enskygr234.github.io/ayazle/"><img src="img/ayazle.gif" alt="Ayazle oyununun tanıtımı" width="100%"></a>
+
+### [Ayazle](https://github.com/Enskygr234/ayazle)
+<code>Kelime oyunu</code> <code>999 seviye</code>
+
+Gizli Türkçe kelimeyi bul, anlamını da öğren.
+
+<a href="https://enskygr234.github.io/ayazle/"><img src="https://img.shields.io/badge/Oyna-14709b?style=flat-square" alt="Oyna"></a> <a href="https://github.com/Enskygr234/winter-browser-releases/releases/download/wd-ayazle/Ayazle.apk"><img src="https://img.shields.io/badge/APK%20indir-0f7a55?style=flat-square&logo=android&logoColor=white" alt="APK indir"></a>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/Enskygr234/FloatingDock"><img src="img/floatingdock.png" alt="FloatingDock'un tam ekran Başlat menüsü" width="100%"></a>
 
 ### [FloatingDock](https://github.com/Enskygr234/FloatingDock)
+<code>Windows 10/11</code> <code>WPF</code>
 
-Windows 10 ve 11 için yumuşak görünümlü dock, üst çubuk, tam ekran Başlat menüsü ve müzik adası.
+Dock, üst çubuk, tam ekran Başlat menüsü ve müzik adasıyla Windows'a yeni bir görünüm.
 
-[Son sürümü indir](https://github.com/Enskygr234/FloatingDock/releases/latest)
+<a href="https://github.com/Enskygr234/FloatingDock/releases/latest"><img src="https://img.shields.io/badge/Windows%20i%C3%A7in%20indir-a34f00?style=flat-square" alt="Windows için indir"></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://enskygr234.github.io/Winterball/"><img src="docs/winterball.png" alt="Winterball uygulamasının maç listesi ve maç ayrıntıları" width="100%"></a>
+
+### [Winterball](https://github.com/Enskygr234/Winterball)
+<code>Canlı skor</code> <code>14 lig</code>
+
+Canlı skorlar, goller, kadrolar ve puan durumları.
+
+<a href="https://enskygr234.github.io/Winterball/"><img src="https://img.shields.io/badge/Web%27de%20a%C3%A7-14709b?style=flat-square" alt="Web'de aç"></a> <a href="https://github.com/Enskygr234/winter-browser-releases/releases/download/wd-winterball/Winterball.apk"><img src="https://img.shields.io/badge/APK%20indir-0f7a55?style=flat-square&logo=android&logoColor=white" alt="APK indir"></a>
 </td>
 </tr>
 </table>
 
-- **[Eclyra Asistan](https://github.com/Enskygr234/eclyra-asistan):** "Hey Eclyra" deyince uyanan, Türkçe konuşan Android sesli asistanı. [APK indir](https://github.com/Enskygr234/eclyra-asistan/releases/latest)
-- **[Kalem](https://github.com/Enskygr234/kalem):** Windows'ta seçtiğin metni düzelten, kısaltan ve çeviren yazım asistanı. Kendi Gemini API anahtarınla çalışır. [İndir](https://github.com/Enskygr234/kalem/releases/latest)
-- **[Ayazle](https://github.com/Enskygr234/ayazle):** 999 seviyeli Türkçe kelime oyunu. Kelimeyi bulunca anlamını da öğrenirsin. [Oyna](https://enskygr234.github.io/ayazle/)
-- **[Türkçe API](https://github.com/Enskygr234/turkce-api):** İller, resmî tatiller ve atasözleri için anahtar istemeyen JSON verileri. [Dene](https://enskygr234.github.io/turkce-api/)
+<table>
+<tr>
+<td width="50%" valign="top">
 
-## Tüm projeler
+### [🌙 Eclyra Asistan](https://github.com/Enskygr234/eclyra-asistan)
+<code>Kotlin</code> <code>Gemini</code>
+
+"Hey Eclyra" deyince uyanan, Türkçe konuşan Android sesli asistanı.
+
+<a href="https://github.com/Enskygr234/eclyra-asistan/releases/latest"><img src="https://img.shields.io/badge/APK%20indir-0f7a55?style=flat-square&logo=android&logoColor=white" alt="APK indir"></a>
+</td>
+<td width="50%" valign="top">
+
+### [🖋️ Kalem](https://github.com/Enskygr234/kalem)
+<code>C#</code> <code>WPF</code> <code>Gemini</code>
+
+Seçtiğin metni düzelten, kısaltan ve çeviren yazım asistanı. Kendi API anahtarınla çalışır.
+
+<a href="https://github.com/Enskygr234/kalem/releases/latest"><img src="https://img.shields.io/badge/Windows%20i%C3%A7in%20indir-a34f00?style=flat-square" alt="Windows için indir"></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [🧿 Korku Modu](https://github.com/Enskygr234/korku-modu)
+<code>Minecraft 1.21.1</code> <code>Fabric</code>
+
+Albastı yalnızca ona bakmadığında yaklaşır. Nazar Boncuğu taşıyorsan sana saldıramaz.
+
+<a href="https://github.com/Enskygr234/winter-browser-releases/releases/download/wd-korku-modu/korku-modu-1.21.1.jar"><img src="https://img.shields.io/badge/Modu%20indir-a34f00?style=flat-square" alt="Modu indir"></a>
+</td>
+<td width="50%" valign="top">
+
+### [📚 Türkçe API](https://github.com/Enskygr234/turkce-api)
+<code>JSON</code> <code>Anahtarsız</code>
+
+İller, resmî tatiller ve atasözleri için hazır Türkçe veriler.
+
+<a href="https://enskygr234.github.io/turkce-api/"><img src="https://img.shields.io/badge/Canl%C4%B1%20dene-14709b?style=flat-square" alt="Canlı dene"></a>
+</td>
+</tr>
+</table>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ayrac-koyu.svg">
+  <img src="assets/ayrac-acik.svg" alt="" width="100%">
+</picture>
+
+## 📦 Tüm projeler
 
 <details>
-<summary><b>Oyunlar</b></summary>
+<summary><b>🎮 Oyunlar</b></summary>
 <br>
 
 | Proje | Açıklama |
@@ -72,7 +178,7 @@ Windows 10 ve 11 için yumuşak görünümlü dock, üst çubuk, tam ekran Başl
 </details>
 
 <details>
-<summary><b>Android uygulamaları</b></summary>
+<summary><b>📱 Android uygulamaları</b></summary>
 <br>
 
 | Proje | Açıklama |
@@ -94,7 +200,7 @@ Windows 10 ve 11 için yumuşak görünümlü dock, üst çubuk, tam ekran Başl
 </details>
 
 <details>
-<summary><b>Windows araçları</b></summary>
+<summary><b>🪟 Windows araçları</b></summary>
 <br>
 
 | Proje | Açıklama |
@@ -116,7 +222,7 @@ Windows 10 ve 11 için yumuşak görünümlü dock, üst çubuk, tam ekran Başl
 </details>
 
 <details>
-<summary><b>Web, API ve botlar</b></summary>
+<summary><b>🌐 Web, API ve botlar</b></summary>
 <br>
 
 | Proje | Açıklama |
@@ -135,14 +241,31 @@ Windows 10 ve 11 için yumuşak görünümlü dock, üst çubuk, tam ekran Başl
 
 </details>
 
-## Kullandıklarım
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ayrac-koyu.svg">
+  <img src="assets/ayrac-acik.svg" alt="" width="100%">
+</picture>
 
-- **Diller:** JavaScript, Python, Kotlin, Java, C#, HTML ve CSS
-- **Oyun ve arayüz:** Three.js, Phaser 3, React, Vite, Fabric (Minecraft)
-- **Mobil ve masaüstü:** Jetpack Compose, Capacitor, Electron, .NET / WPF
-- **Altyapı:** Node.js, SQLite, GitHub Actions
+## 🛠️ Teknolojiler
 
-## Son yayınlar
+<div align="center">
+
+<p><img src="https://img.shields.io/badge/JavaScript-16304a?style=for-the-badge&logo=javascript&logoColor=8fdcff" alt="JavaScript"> <img src="https://img.shields.io/badge/Python-16304a?style=for-the-badge&logo=python&logoColor=8fdcff" alt="Python"> <img src="https://img.shields.io/badge/Kotlin-16304a?style=for-the-badge&logo=kotlin&logoColor=8fdcff" alt="Kotlin"> <img src="https://img.shields.io/badge/Java-16304a?style=for-the-badge&logo=openjdk&logoColor=8fdcff" alt="Java"> <img src="https://img.shields.io/badge/C%23-16304a?style=for-the-badge&logo=dotnet&logoColor=8fdcff" alt="C#"> <img src="https://img.shields.io/badge/HTML5-16304a?style=for-the-badge&logo=html5&logoColor=8fdcff" alt="HTML5"> <img src="https://img.shields.io/badge/CSS-16304a?style=for-the-badge&logo=css&logoColor=8fdcff" alt="CSS"></p>
+
+<p><img src="https://img.shields.io/badge/Three.js-16304a?style=for-the-badge&logo=threedotjs&logoColor=ffb35c" alt="Three.js"> <img src="https://img.shields.io/badge/Phaser%203-16304a?style=for-the-badge" alt="Phaser 3"> <img src="https://img.shields.io/badge/React-16304a?style=for-the-badge&logo=react&logoColor=ffb35c" alt="React"> <img src="https://img.shields.io/badge/Vite-16304a?style=for-the-badge&logo=vite&logoColor=ffb35c" alt="Vite"> <img src="https://img.shields.io/badge/Fabric-16304a?style=for-the-badge" alt="Fabric"></p>
+
+<p><img src="https://img.shields.io/badge/Android-16304a?style=for-the-badge&logo=android&logoColor=5ee6b0" alt="Android"> <img src="https://img.shields.io/badge/Jetpack%20Compose-16304a?style=for-the-badge&logo=jetpackcompose&logoColor=5ee6b0" alt="Jetpack Compose"> <img src="https://img.shields.io/badge/Capacitor-16304a?style=for-the-badge&logo=capacitor&logoColor=5ee6b0" alt="Capacitor"> <img src="https://img.shields.io/badge/Electron-16304a?style=for-the-badge&logo=electron&logoColor=5ee6b0" alt="Electron"> <img src="https://img.shields.io/badge/.NET%20%2F%20WPF-16304a?style=for-the-badge&logo=dotnet&logoColor=5ee6b0" alt=".NET / WPF"></p>
+
+<p><img src="https://img.shields.io/badge/Node.js-16304a?style=for-the-badge&logo=nodedotjs&logoColor=8fdcff" alt="Node.js"> <img src="https://img.shields.io/badge/SQLite-16304a?style=for-the-badge&logo=sqlite&logoColor=8fdcff" alt="SQLite"> <img src="https://img.shields.io/badge/GitHub%20Actions-16304a?style=for-the-badge&logo=githubactions&logoColor=8fdcff" alt="GitHub Actions"></p>
+
+</div>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ayrac-koyu.svg">
+  <img src="assets/ayrac-acik.svg" alt="" width="100%">
+</picture>
+
+## 🚀 Son yayınlar
 
 <!-- YAYIN:BASLA -->
 | Yayın | Tarih |
@@ -156,7 +279,12 @@ Windows 10 ve 11 için yumuşak görünümlü dock, üst çubuk, tam ekran Başl
 <sub>Hepsi ve daha fazlası: [enskygr234.github.io](https://enskygr234.github.io/)</sub>
 <!-- YAYIN:BITIS -->
 
-## GitHub'da
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ayrac-koyu.svg">
+  <img src="assets/ayrac-acik.svg" alt="" width="100%">
+</picture>
+
+## 📊 GitHub'da
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="dist/ozet-koyu.svg">
@@ -169,6 +297,11 @@ Windows 10 ve 11 için yumuşak görünümlü dock, üst çubuk, tam ekran Başl
 </picture>
 
 <sub>Kartları her gece GitHub Actions yeniliyor. Dil oranları açık repolardaki kod miktarına göre hesaplanıyor. Lisans bilgisi her projenin kendi reposunda.</sub>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ayrac-koyu.svg">
+  <img src="assets/ayrac-acik.svg" alt="" width="100%">
+</picture>
 
 <!-- KIS:BASLA -->
 <p align="center"><sub>Nardugan'a (kış gündönümü) <b>21 gün</b> kaldı &nbsp;<code>▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▱</code><br>Her gün kendiliğinden güncellenir · son: 30 Kasım 2026</sub></p>

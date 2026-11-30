@@ -25,8 +25,10 @@ DIL_RENK = {
 GIZLE = {"Batchfile", "Procfile", "Dockerfile", "Makefile"}
 
 TEMALAR = {
-    "koyu": {"zemin": "#0f2033", "kenar": "#24405a", "yazi": "#eef6fa", "soluk": "#9db8c9", "diger": "#5f7f95"},
-    "acik": {"zemin": "#f5fafd", "kenar": "#cfe0eb", "yazi": "#12344a", "soluk": "#4a6b80", "diger": "#9db4c3"},
+    "koyu": {"zemin": "#0f2033", "kenar": "#24405a", "yazi": "#eef6fa", "soluk": "#9db8c9", "diger": "#5f7f95",
+             "kutu": "#162d45", "vurgu": ["#ffb35c", "#5fd0f5", "#5ee6b0"]},
+    "acik": {"zemin": "#f5fafd", "kenar": "#cfe0eb", "yazi": "#12344a", "soluk": "#4a6b80", "diger": "#9db4c3",
+             "kutu": "#ffffff", "vurgu": ["#b35900", "#14709b", "#0f7a55"]},
 }
 
 
@@ -116,31 +118,43 @@ def sayi(n):
 
 
 def svg_ozet(veri, t):
-    G, Y = 800, 218
+    G, Y = 800, 262
     etiket = (f"{sayi(veri['repo'])} açık repo, son bir yılda {sayi(veri['katki'])} katkı, {sayi(veri['dil_sayisi'])} dil. "
               + ", ".join(f"{d} %{o * 100:.1f}" for d, o in veri["diller"]))
     p = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {G} {Y}" width="{G}" height="{Y}" role="img" aria-label="{etiket}">',
          f"""<style>
 text{{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif;fill:{t['soluk']};font-size:15px}}
-.s{{font-size:34px;font-weight:700;fill:{t['yazi']}}}
 .d{{fill:{t['yazi']};font-weight:600}}
+.gir{{opacity:0;animation:gir .8s ease-out forwards}}
+@keyframes gir{{from{{opacity:0;transform:translateY(8px)}}to{{opacity:1;transform:none}}}}
+.serit{{transform-origin:32px 0;animation:ac 1.6s cubic-bezier(.2,.8,.2,1) both}}
+@keyframes ac{{from{{transform:scaleX(0)}}to{{transform:none}}}}
+.tane{{transform-box:fill-box;transform-origin:center;animation:don 20s linear infinite}}
+@keyframes don{{to{{transform:rotate(360deg)}}}}
+@media (prefers-reduced-motion:reduce){{.gir,.serit,.tane{{animation:none;opacity:1}}}}
 </style>""",
          f'<rect x=".5" y=".5" width="{G - 1}" height="{Y - 1}" rx="12" fill="{t["zemin"]}" stroke="{t["kenar"]}"/>']
     for i, (ad, deger) in enumerate([("açık repo", veri["repo"]), ("son 1 yılda katkı", veri["katki"]),
                                      ("kullanılan dil", veri["dil_sayisi"])]):
-        x = 32 + i * 250
-        p.append(f'<text class="s" x="{x}" y="58">{sayi(deger)}</text><text x="{x}" y="82">{ad}</text>')
+        x, renk = 32 + i * 250, t["vurgu"][i]
+        kol = "".join(f'<path transform="rotate({k})" d="M0 0V-17M0 -10l-5 -5M0 -10l5 -5"/>' for k in range(0, 360, 60))
+        p.append(f'<g class="gir" style="animation-delay:{i * .15:.2f}s">'
+                 f'<rect x="{x}" y="28" width="236" height="92" rx="12" fill="{t["kutu"]}" stroke="{t["kenar"]}"/>'
+                 f'<text x="{x + 20}" y="74" style="font-size:38px;font-weight:700;fill:{renk}">{sayi(deger)}</text>'
+                 f'<text x="{x + 20}" y="102">{ad}</text>'
+                 f'<g transform="translate({x + 200} 64)"><g class="tane" stroke="{renk}" stroke-width="2" '
+                 f'stroke-linecap="round" fill="none" opacity=".75">{kol}</g></g></g>')
 
     x0, w = 32, G - 64
-    p.append(f'<clipPath id="serit"><rect x="{x0}" y="106" width="{w}" height="12" rx="6"/></clipPath><g clip-path="url(#serit)">')
+    p.append(f'<clipPath id="serit"><rect x="{x0}" y="144" width="{w}" height="16" rx="8"/></clipPath><g clip-path="url(#serit)"><g class="serit">')
     x = x0
     for dil, oran in veri["diller"]:
-        p.append(f'<rect x="{x:.1f}" y="106" width="{oran * w:.1f}" height="12" fill="{DIL_RENK.get(dil, t["diger"])}" '
+        p.append(f'<rect x="{x:.1f}" y="144" width="{oran * w:.1f}" height="16" fill="{DIL_RENK.get(dil, t["diger"])}" '
                  f'stroke="{t["zemin"]}" stroke-width="1"/>')
         x += oran * w
-    p.append("</g>")
+    p.append("</g></g>")
     for i, (dil, oran) in enumerate(veri["diller"]):
-        x, y = x0 + (i % 4) * 187, 152 + (i // 4) * 32
+        x, y = x0 + (i % 4) * 187, 194 + (i // 4) * 34
         p.append(f'<circle cx="{x + 6}" cy="{y - 5}" r="6" fill="{DIL_RENK.get(dil, t["diger"])}" stroke="{t["kenar"]}"/>'
                  f'<text x="{x + 20}" y="{y}"><tspan class="d">{dil}</tspan> %{oran * 100:.1f}</text>')
     p.append("</svg>")
