@@ -279,11 +279,11 @@ Albastı yalnızca ona bakmadığında yaklaşır. Nazar Boncuğu taşıyorsan s
 <!-- YAYIN:BASLA -->
 | Yayın | Tarih |
 |---|---|
+| [Kuzey Hattı 1.8.0](https://github.com/Enskygr234/kuzey-hatti/releases/tag/v1.8.0) | 9 Aralık 2026 |
+| [Tipi 1.1.0](https://github.com/Enskygr234/tipi/releases/tag/v1.1.0) | 9 Aralık 2026 |
 | [CarLink - son sürüm](https://github.com/Enskygr234/CarLink/releases/tag/son-surum) | 5 Aralık 2026 |
 | [Eclyra Asistan 1.0.6](https://github.com/Enskygr234/eclyra-asistan/releases/tag/v1.0.6) | 28 Kasım 2026 |
 | [EduVerse AI · build 5](https://github.com/Enskygr234/eduverse-ai/releases/tag/build-5) | 16 Kasım 2026 |
-| [FloatingDock 1.5.0](https://github.com/Enskygr234/FloatingDock/releases/tag/v1.5.0) | 11 Kasım 2026 |
-| [Kalem 1.0.0](https://github.com/Enskygr234/kalem/releases/tag/v1.0.0) | 9 Kasım 2026 |
 
 <sub>Hepsi ve daha fazlası: [enskygr234.github.io](https://enskygr234.github.io/)</sub>
 <!-- YAYIN:BITIS -->
@@ -313,5 +313,5 @@ Albastı yalnızca ona bakmadığında yaklaşır. Nazar Boncuğu taşıyorsan s
 </picture>
 
 <!-- KIS:BASLA -->
-<p align="center"><sub>Nardugan'a (kış gündönümü) <b>12 gün</b> kaldı &nbsp;<code>▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▱</code><br>Her gün kendiliğinden güncellenir · son: 9 Aralık 2026</sub></p>
+<p align="center"><sub>Nardugan'a (kış gündönümü) <b>11 gün</b> kaldı &nbsp;<code>▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▱</code><br>Her gün kendiliğinden güncellenir · son: 10 Aralık 2026</sub></p>
 <!-- KIS:BITIS -->
