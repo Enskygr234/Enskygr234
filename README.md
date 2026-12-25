@@ -313,5 +313,5 @@ Albastı yalnızca ona bakmadığında yaklaşır. Nazar Boncuğu taşıyorsan s
 </picture>
 
 <!-- KIS:BASLA -->
-<p align="center"><sub>Nardugan'a (kış gündönümü) <b>362 gün</b> kaldı &nbsp;<code>▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱</code><br>Her gün kendiliğinden güncellenir · son: 24 Aralık 2026</sub></p>
+<p align="center"><sub>Nardugan'a (kış gündönümü) <b>361 gün</b> kaldı &nbsp;<code>▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱</code><br>Her gün kendiliğinden güncellenir · son: 25 Aralık 2026</sub></p>
 <!-- KIS:BITIS -->
