@@ -72,7 +72,7 @@ def yayin_bolumu():
         for y in (api(f"repos/{KULLANICI}/{repo['name']}/releases?per_page=5") or []):
             if y.get("published_at") and not y.get("draft") and not y.get("prerelease"):
                 surum = y.get("name") or y["tag_name"]
-                ad = surum if sade(repo["name"]) in sade(surum) else f"{repo['name']} · {surum}"
+                ad = surum if sade(repo["name"]) in sade(surum) or surum.startswith("Winterdeck") else f"{repo['name']} · {surum}"
                 yayinlar.append((y["published_at"], ad, y["html_url"]))
                 break  # her projeden yalnızca en yeni yayın
     if not yayinlar:

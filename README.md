@@ -25,6 +25,15 @@ Hikâyesi olan oyunlar ve günlük işleri kolaylaştıran uygulamalar yapıyoru
 
 ## 🎮 Proje vitrini
 
+<a href="https://apps.microsoft.com/detail/9PJHFNNX1BGC"><img src="img/winterdeck.jpg" alt="Winterdeck masaüstü: altta yüzen dock, üstte suratlı kapsül" width="100%"></a>
+
+### 🪟 [Winterdeck](https://github.com/Enskygr234/FloatingDock)
+<code>Microsoft Store'da</code> <code>Windows 10/11</code> <code>C#</code> <code>WPF</code> <code>Android</code>
+
+Windows'a yeni bir görünüm: yüzen dock, üstte hava durumuna göre giyinen ve müzikte keyiflenen bir surat, kendi Başlat menüsü. Telefonunu da bağlar, mesajlara bilgisayardan cevap yazarsın. <sub>Eski adı FloatingDock.</sub>
+
+<a href="https://apps.microsoft.com/detail/9PJHFNNX1BGC"><img src="https://img.shields.io/badge/Microsoft%20Store%27dan%20kur-0078D4?style=flat-square" alt="Microsoft Store'dan kur"></a> <a href="https://github.com/Enskygr234/FloatingDock/releases/latest"><img src="https://img.shields.io/badge/Kurulumsuz%20s%C3%BCr%C3%BCm-a34f00?style=flat-square" alt="Kurulumsuz sürüm"></a> <a href="https://github.com/Enskygr234/FloatingDock/releases/tag/android-son"><img src="https://img.shields.io/badge/Telefon%20uygulamas%C4%B1-0f7a55?style=flat-square&logo=android&logoColor=white" alt="Telefon uygulaması"></a>
+
 <a href="https://enskygr234.github.io/ensdewloper.github.io/son-vardiya/"><img src="img/son-vardiya.gif" alt="Son Vardiya: karanlık çarşıda fenerle yürürken telsizden Nevzat konuşuyor" width="100%"></a>
 
 ### 🔦 [Son Vardiya](https://github.com/Enskygr234/Son-Vardiya)
@@ -80,17 +89,7 @@ Gizli Türkçe kelimeyi bul, anlamını da öğren.
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<a href="https://github.com/Enskygr234/FloatingDock"><img src="img/floatingdock.png" alt="FloatingDock'un tam ekran Başlat menüsü" width="100%"></a>
-
-### [FloatingDock](https://github.com/Enskygr234/FloatingDock)
-<code>Windows 10/11</code> <code>WPF</code>
-
-Dock, üst çubuk, tam ekran Başlat menüsü ve müzik adasıyla Windows'a yeni bir görünüm.
-
-<a href="https://github.com/Enskygr234/FloatingDock/releases/latest"><img src="https://img.shields.io/badge/Windows%20i%C3%A7in%20indir-a34f00?style=flat-square" alt="Windows için indir"></a>
-</td>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 <a href="https://enskygr234.github.io/Winterball/"><img src="docs/winterball.png" alt="Winterball uygulamasının maç listesi ve maç ayrıntıları" width="100%"></a>
 
 ### [Winterball](https://github.com/Enskygr234/Winterball)
@@ -213,7 +212,7 @@ Albastı yalnızca ona bakmadığında yaklaşır. Nazar Boncuğu taşıyorsan s
 | [SA Garage](https://github.com/Enskygr234/sa-garage) | San Andreas launcher ve mod yöneticisi |
 | [PC Cep Asistanı](https://github.com/Enskygr234/pc-cep-asistani) | Kurulumsuz sistem bilgisi ve tanılama |
 | [Winter Browser](https://github.com/Enskygr234/winter-browser-releases) | Fütüristik masaüstü tarayıcı |
-| [FloatingDock](https://github.com/Enskygr234/FloatingDock) | Windows 10/11 için kil tasarımlı dock, üst çubuk ve Başlat menüsü |
+| [Winterdeck](https://github.com/Enskygr234/FloatingDock) | Windows 10/11 için yüzen dock, suratlı üst kapsül ve Başlat menüsü · [Microsoft Store](https://apps.microsoft.com/detail/9PJHFNNX1BGC) |
 | [Kalem](https://github.com/Enskygr234/kalem) | Her uygulamada çalışan yapay zekâ yazım asistanı (`Ctrl+Alt+Boşluk`) |
 | [Pano](https://github.com/Enskygr234/pano) | Aranabilir pano (clipboard) geçmişi (`Ctrl+Alt+V`) |
 | [Adlandır](https://github.com/Enskygr234/adlandir) | Canlı önizlemeli, geri alınabilir toplu dosya adlandırma |
